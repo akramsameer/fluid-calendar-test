@@ -75,7 +75,7 @@ dev-access/
 
 # SaaS submodule (in public repo, this is a git submodule)
 # Uncomment the line below when this becomes the public repo
-# saas/
+saas/
 
 # SaaS-only directories (not present in OS-only builds)
 src/saas/
